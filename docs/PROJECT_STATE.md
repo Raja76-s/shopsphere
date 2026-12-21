@@ -50,12 +50,12 @@ TBD (Day 9).
 ## Environment setup
 - Git 2.56, Temurin JDK 21, IntelliJ IDEA 2025.3, VS Code, Node.js 26
 - ⚠️ Oracle JDK 22 is earlier on PATH; must switch to JDK 21 before Day 8 (Maven uses JAVA_HOME).
-- ⚠️ `C:\Users\Rajas\.local\bin` (Claude Code CLI) may need to be added to PATH.
+- ⚠️ `%USERPROFILE%\.local\bin` (Claude Code CLI) may need to be added to PATH.
 
 ## Git branch and commit status
 - Branches: `main`, `develop`, `feature/SHOP-1-project-skeleton`
-- Remote: not yet pushed (GitHub repo pending)
-- Open PR: SHOP-1 (feature → develop), pending
+- Remote: `origin` → https://github.com/Raja76-s/shopsphere (all 3 branches pushed)
+- Open PR: #1 SHOP-1 (feature → develop), in review
 
 ## Testing status
 No code yet, no tests.
