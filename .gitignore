@@ -1,0 +1,42 @@
+# ---------- Java / Maven (backend) ----------
+target/
+*.class
+*.jar
+*.war
+*.log
+hs_err_pid*
+
+# ---------- Node / Next.js (frontend) ----------
+node_modules/
+.next/
+out/
+dist/
+build/
+npm-debug.log*
+yarn-error.log*
+.turbo/
+
+# ---------- IDEs ----------
+.idea/
+*.iml
+.vscode/
+*.swp
+
+# ---------- OS files ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------- Secrets & local config (NEVER commit) ----------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+application-local.yml
+application-local.properties
+
+# ---------- Test / coverage output ----------
+coverage/
+test-results/
+playwright-report/
